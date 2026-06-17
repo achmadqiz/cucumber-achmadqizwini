@@ -9,7 +9,7 @@ Package: `com.achmadqizwini.cucumber`
 ## SIT Document
 
 You can view the System Integration Testing (SIT) Document here:
-- [SIT Document - Google Spreadsheet](https://docs.google.com/spreadsheets/d/your-spreadsheet-id-here/edit) *(Please replace this placeholder with your actual Google Spreadsheet link)*
+- [SIT Document - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZzSnqB0DavbqGYSQ_9l06btXVED_XApJDCu1FWuBJb4/edit?gid=0#gid=0)
 
 ---
 
@@ -142,3 +142,4 @@ Cucumber menghasilkan report otomatis:
 | Locator | content-desc/xpath | id/css/data-test |
 | Assertion | TestNG Assert | TestNG Assert (tetap) |
 | Logging | SLF4J + Logback | SLF4J + Logback (tetap) |
+s
